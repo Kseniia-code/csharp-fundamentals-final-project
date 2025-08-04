@@ -1,0 +1,45 @@
+[
+    {
+        "name": "Xiaomi Redmi Note 14",
+        "company": "Xiaomi",
+        "price": 200,
+        "color": "Black",
+        "memoryCapacity": 5
+    },
+    {
+        "name": "Motorola Talkabout T482",
+        "company": "Motorola",
+        "price": 114.20,
+        "range": 9.7,
+        "presenceOfAnsweringMachine": true
+    },
+    {
+        "name": "Samsung Galaxy A16",
+        "company": "Samsung",
+        "price": 249.99,
+        "color": "Gold",
+        "memoryCapacity": 5
+    },
+    {
+        "name": "Motorola BPR50DX",
+        "company": "Motorola",
+        "price": 337,
+        "range": 10,
+        "presenceOfAnsweringMachine": false
+    },
+    {
+        "name": "iPhone 12 Pro",
+        "company": "Apple",
+        "price": 220,
+        "color": "Gold",
+        "memoryCapacity": 128
+    },
+    {
+        "name": "Motorola CP200d",
+        "company": "Motorola",
+        "price": 559,
+        "range": 5.5,
+        "presenceOfAnsweringMachine": true
+    }
+
+]

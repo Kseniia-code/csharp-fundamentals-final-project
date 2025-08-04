@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfanyType xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:MobilePhone">
+		<d2p1:Name>iPhone 16 Pro Max</d2p1:Name>
+		<d2p1:Company>Apple</d2p1:Company>
+		<d2p1:Price>1500</d2p1:Price>
+		<d2p1:Color>Desert Titanium</d2p1:Color>
+		<d2p1:MemoryCapacity>256</d2p1:MemoryCapacity>
+	</anyType>
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:Radiophone">
+		<d2p1:Name>Baofeng BF-88E (PMR446)</d2p1:Name>
+		<d2p1:Company>Baofeng</d2p1:Company>
+		<d2p1:Price>15</d2p1:Price>
+		<d2p1:Range>10</d2p1:Range>
+		<d2p1:PresenceOfAnsweringMachine>false</d2p1:PresenceOfAnsweringMachine>
+	</anyType>
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:MobilePhone">
+		<d2p1:Name>Motorola Edge 40</d2p1:Name>
+		<d2p1:Company>Motorola</d2p1:Company>
+		<d2p1:Price>450</d2p1:Price>
+		<d2p1:Color>Black</d2p1:Color>
+		<d2p1:MemoryCapacity>256</d2p1:MemoryCapacity>
+	</anyType>
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:Radiophone">
+		<d2p1:Name>Baofeng DM-1702 DMR GPS</d2p1:Name>
+		<d2p1:Company>Baofeng</d2p1:Company>
+		<d2p1:Price>79</d2p1:Price>
+		<d2p1:Range>9.9</d2p1:Range>
+		<d2p1:PresenceOfAnsweringMachine>true</d2p1:PresenceOfAnsweringMachine>
+	</anyType>
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:MobilePhone">
+		<d2p1:Name>Google Pixel 9a</d2p1:Name>
+		<d2p1:Company>Google</d2p1:Company>
+		<d2p1:Price>450</d2p1:Price>
+		<d2p1:Color>Peony</d2p1:Color>
+		<d2p1:MemoryCapacity>128</d2p1:MemoryCapacity>
+	</anyType>
+	<anyType xmlns:d2p1="http://schemas.datacontract.org/2004/07/" i:type="d2p1:Radiophone">
+		<d2p1:Name>SmartPursue 5G Global Walkie</d2p1:Name>
+		<d2p1:Company>SmartPursue</d2p1:Company>
+		<d2p1:Price>170</d2p1:Price>
+		<d2p1:Range>25</d2p1:Range>
+		<d2p1:PresenceOfAnsweringMachine>true</d2p1:PresenceOfAnsweringMachine>
+	</anyType>
+</ArrayOfanyType>
